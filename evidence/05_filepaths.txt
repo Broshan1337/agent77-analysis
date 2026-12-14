@@ -1,0 +1,31 @@
+note: the Go string pool concatenates literals with no separators, so raw grep output merges
+adjacent strings. the real paths are inside the runs below — trailing fragments (registry keys,
+GUIDs, .sys driver names, config keys, log text) are separate literals, not part of the path.
+the C:\Program Files\QEMU / VMware / VirtualBox / Parallels / RedHat entries are VM-check
+indicators, not files the malware writes.
+
+%APPDATA%\Exodus\exodus.wallet holds seed.seco plus the
+C:\ProgramData\DefenderRemover
+C:\ProgramData\DefenderRemover\IFilterGraph
+C:\Program Files\Microsoft\Windows Subsystem for Linuxno tiktok session cookie found (run TikTok Grab first)Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstallfmt
+C:\Program Files\oracle\virtualbox guest additionsC
+C:\Program Files\Parallelsnothing installed to clearpersistence_spread_install reachable from the targetvideo_id and text requiredsc config 
+C:\Program Files\QEMU\\.\pipe\VBoxMiniRdDN\b0x
+C:\Program Files\RedHat\VirtIO-Wingravedigger started watching pids boot service
+C:\Program Files\VMware
+C:\Program Files\VMware\VMware Toolsbb926e54-e3ca-40fd-ae90-2764341e779290059c37-1320-41a4-b58d-2b75a9850d2f\b4
+C:\Program Files (x86)\VMware\bX
+C:\Windows\System32accounts.google.comDIDY_FALLBACK_HOSTSimap.mail.yahoo.comimap.rediffmail.comaudio_stream_statuscrypto_clipper_stopenable_controlpanelminecraft_grab_fullshutdown 
+C:\Windows\System32\cmd.exeguard started watching pid guard relaunched main agentcannot derive app-bound keyboot service
+C:\Windows\System32\drivers\etc\hostsa005 UID FETCH %d (BODY.PEEK
+C:\Windows\System32\ntdll.dll
+C:\Windows\System32\shell32.dll
+C:\Windows\Temp\after object keyexpected integer
+C:\Windowsvboxsf.sysvmhgfs.sysvmscsi.sysvmxnet.syshv_kvp.syshv_vss.syshv_rdv.syshv_ide.syshv_pci.sysxenbus.sysnetkvm.sysvioser.sysvirtualboxvmwaretrayvmwareuservmware-vmxxenservicemathwalletblockstackphantomappauth_tokends_user_id.twitch.tvauth-tokenDIDY_MUTEXDIDY_DELAYDIDY_SLEEPDIDY_TGENTDIDY_RKDIRExodus.exe(
+%LOCALAPPDATA%%
+%LOCALAPPDATA%%service WindowsServiceCheck created and startedNew agent staged. Handing off to the updater...wmic path win32_VideoController get name 
+%LOCALAPPDATA%%Software\Microsoft\Windows\CurrentVersion\RunServicesOnceSoftware\Wow6432Node\Microsoft\Windows\CurrentVersion\Runhttps
+%TEMP%\
+%TEMP%\au_
+%TEMP%\Startupcookieshistorytoolkitrootkitdll_dirmessage bytes
+%WINDIR%\system32\cmd.exe 

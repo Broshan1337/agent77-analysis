@@ -1,0 +1,586 @@
+### main.main  (37 main.* callees)
+    main.(_dxgiCapture).close
+    main.(_dxgiCapture).frame
+    main.acquireMutex
+    main.agentDiag
+    main.armAntiKill
+    main.bootloaderExePath
+    main.bootloaderRun
+    main.buildStealerVault
+    main.captureFrame
+    main.dial
+    main.discordDiag
+    main.discordTokens
+    main.dxgiNewCapture
+    main.firstRunLog
+    main.ghostRespawnInit
+    main.installBootloader
+    main.isAdmin
+    main.liveDiscordTokens
+    main.miningDisabledByFile
+    main.mustDecodeJPEG
+    main.persist
+    main.readLoop
+    main.register
+    main.rootkitInit
+    main.runGravedigger
+    main.runGuard
+    main.safeGo
+    main.scheduleRetireOlder
+    main.selfExe
+    main.sessionRelay
+    main.showFakeError
+    main.sleepReconnect
+    main.stopDesktop
+    main.tgNotifyOnce
+    main.vmCheck
+    main.workerPersist
+    main.wormInit
+### main.register  (3 main.* callees)
+    main.machineID
+    main.osInfo
+    main.sendMsg
+### main.readLoop  (2 main.* callees)
+    main.handleCmd
+    main.safeGo
+### main.handleCmd  (165 main.* callees)
+    main.absPath
+    main.agentUpdate
+    main.agentUpdateSeamless
+    main.antiDebug
+    main.astreamStart
+    main.astreamStatusMap
+    main.astreamStop
+    main.audioCapture
+    main.bitsPersist
+    main.blackoutStart
+    main.blackoutStop
+    main.blockStart
+    main.blockStop
+    main.bootkitStatus
+    main.bulkAnyInt
+    main.captureScreenshotRaw
+    main.cdDoor
+    main.chatSend
+    main.chatStart
+    main.clearLogs
+    main.collect2FA
+    main.collectCredsCmd
+    main.collectDiscordRecon
+    main.collectEmailCreds
+    main.collectExtWallets
+    main.collectGameSessions
+    main.collectGrowtopia
+    main.collectStartups
+    main.comHijack
+    main.copyFile
+    main.cryptoClipperStart
+    main.deescalate
+    main.defenderExclude
+    main.defenderKitRun
+    main.disarm
+    main.discordTokens
+    main.dispatchAgentScript
+    main.downloadURL
+    main.driveSpreadAll
+    main.elevateSelf
+    main.emailSweep
+    main.encodePNG
+    main.fileWatch
+    main.findPidByName
+    main.firewallSet
+    main.gatherAll
+    main.getClipboardText
+    main.grabAutologin
+    main.grabSocialSessions
+    main.h264Start
+    main.h264StatusSnap
+    main.handleInput
+    main.injPing
+    main.injectDLL
+    main.injectDiscord
+    main.injectGetToken
+    main.injectionCallback
+    main.injectionStatus
+    main.installBootkit
+    main.jsonString
+    main.keylogClear
+    main.keylogDump
+    main.keylogFileClear
+    main.keylogFileDump
+    main.keylogFileStart
+    main.keylogFileStop
+    main.keylogStart
+    main.keylogStop
+    main.killProcess
+    main.launchHidden
+    main.locationGrabJSON
+    main.mailTapStart
+    main.mailTapStatusSnap
+    main.messengerSteal
+    main.minecraftGrabData
+    main.minecraftGrabFull
+    main.minerPID
+    main.monitorPower
+    main.msgbox
+    main.openNote
+    main.perfStart
+    main.perfStatusSnap
+    main.persist
+    main.persistenceAdd
+    main.persistenceInstall
+    main.persistenceList
+    main.persistenceRemove
+    main.persistenceRemoveAll
+    main.persistenceStatus
+    main.playAudio
+    main.processHollow
+    main.readFileBase64
+    main.readFileHead
+    main.reconSoftware
+    main.recoveryStatus
+    main.regCreateKey
+    main.regDeleteValue
+    main.regList
+    main.regRead
+    main.regWrite
+    main.regWriteDword
+    main.removeBootkit
+    main.removeDiscordInjection
+    main.removePersistence
+    main.requestAdmin
+    main.robloxCookieReport
+    main.rootkitDeploy
+    main.rootkitStop
+    main.rotateScreen
+    main.runDotCommand
+    main.runHidden
+    main.runShellExec
+    main.safeGo
+    main.scanNetworkFull
+    main.schtasksPersist
+    main.searchFiles
+    main.sendErr
+    main.sendMsg
+    main.sendOK
+    main.serverBase
+    main.setClipboardText
+    main.setSitesBlocked
+    main.setSleepPacing
+    main.setTaskbar
+    main.setVolumeMute
+    main.setVolumePercent
+    main.setWallpaper
+    main.sleepPacingHuman
+    main.sleepPacingJSON
+    main.spawnRespawnGhost
+    main.splitArgs
+    main.spreadDiscord
+    main.spreadFiles
+    main.spreadTelegram
+    main.startMic
+    main.startWatchWindows
+    main.stealerFull
+    main.stopAll
+    main.stopAudio
+    main.stopClipboard
+    main.stopDesktop
+    main.stopMic
+    main.sysinfoJSON
+    main.systemProcesses
+    main.tgBuildMessage
+    main.tgSend
+    main.tiktokFindCookie
+    main.tiktokGrab
+    main.tiktokPostComment
+    main.timestomp
+    main.toggleDesktopIcons
+    main.triggerBSOD
+    main.ttsSay
+    main.typeText
+    main.uacBypass
+    main.uacCmstp
+    main.uacWindir
+    main.usbSpread
+    main.volumeStep
+    main.webcamCapture
+    main.webcamStart
+    main.wifiPasswords
+    main.windowsProductKey
+    main.wmiPersist
+    main.writeFileBase64
+### main.dispatchAgentScript  (7 main.* callees)
+    main.locationGrabJSON
+    main.runScriptCommand
+    main.scriptParts
+    main.scriptStringArg
+    main.sendMsg
+    main.streamScriptLog
+    main.stripScriptComment
+### main.stealerFull  (6 main.* callees)
+    main.buildStealerVault
+    main.grabNeedsAdmin
+    main.isAdmin
+    main.sendMsg
+    main.sendVault
+    main.stealViaElevated
+### main.gatherAll  (28 main.* callees)
+    main.chromeBrowsers
+    main.collectExtWallets
+    main.collectGrowtopia
+    main.collectRobloxAppTokens
+    main.collectSecrets
+    main.collectSteam
+    main.collectSteamAccounts
+    main.collectSteamTokens
+    main.collectTelegram
+    main.collectWallets
+    main.discordTokens
+    main.extractChromeKeys
+    main.gamesSummary
+    main.grabAutologin
+    main.grabSocialSessions
+    main.installedSoftware
+    main.minecraftGrabData
+    main.readAutofill
+    main.readCards
+    main.readCookies
+    main.readDownloads
+    main.readFirefoxCookies
+    main.readFirefoxLogins
+    main.readHistory
+    main.readLogins
+    main.sysinfoJSON
+    main.wifiPasswords
+    main.windowsProductKey
+### main.collectCredentials  (8 main.* callees)
+    main.attachSteamTokens
+    main.browserSteamTokens
+    main.collectBrowserCreds
+    main.collectSteamAuth
+    main.extractSteamLoginSecureFromBrowsers
+    main.parseSteamLoginUsers
+    main.steamCefCookies
+    main.steamInstallPathFromReg
+### main.buildStealerVault  (19 main.* callees)
+    main.captureVaultScreenshot
+    main.cleanCookieField
+    main.collectExtraVault
+    main.collectSecretVault
+    main.credentialsJSON
+    main.credentialsTxt
+    main.dbNoteReset
+    main.dbNoteSnapshot
+    main.gatherAll
+    main.getClipboardText
+    main.sanitizeName
+    main.startupEntries
+    main.stealReadSummary
+    main.steamVaultFiles
+    main.telegramVaultFiles
+    main.walletVaultFiles
+    main.whatsappRoot
+    main.whatsappVaultFiles
+    main.zipMinecraftShort
+### main.runGravedigger  (5 main.* callees)
+    main.antiKillDisarmed
+    main.debugLog
+    main.guardExePath
+    main.processAlive
+    main.safeGo
+### main.startGravedigger  (4 main.* callees)
+    main.antiKillDisarmed
+    main.debugLog
+    main.guardExePath
+    main.safeGo
+### main.showFakeError  (0 main.* callees)
+### main.triggerBSOD  (0 main.* callees)
+### main.selfDestruct  (6 main.* callees)
+    main.clearLogs
+    main.disarm
+    main.removePersistence
+    main.runHidden
+    main.safeGo
+    main.selfExe
+### main.installBootkit  (4 main.* callees)
+    main.applyBootConfig
+    main.dropDriver
+    main.installBootkitService
+    main.isElevated
+### main.installBootloader  (6 main.* callees)
+    main.bootloaderExePath
+    main.copyFile
+    main.hiddenInstallDir
+    main.runHidden
+    main.selfExe
+    main.setHiddenAttr
+### main.bootloaderRun  (7 main.* callees)
+    main.acquireBootMutex
+    main.antiKillDisarmed
+    main.copyFile
+    main.hiddenInstallDir
+    main.procRunByName
+    main.selfExe
+    main.setHiddenAttr
+### main.wormInit  (1 main.* callees)
+    main.machineID
+### main.wormSpreadLAN  (1 main.* callees)
+    main.wormLocalIPs
+### main.wormSpreadRemovable  (6 main.* callees)
+    main.machineID
+    main.randHex
+    main.wormDecoyLNK
+    main.wormMarked
+    main.wormRemovableDrives
+    main.wormStagePayload
+### main.wormDeploy  (5 main.* callees)
+    main.randHex
+    main.runHidden
+    main.selfExe
+    main.wormCred
+    main.wormExecTimeout
+### main.uacCmstp  (2 main.* callees)
+    main.runHidden
+    main.selfExe
+### main.uacBypass  (2 main.* callees)
+    main.runHidden
+    main.selfExe
+### main.patchAMSI  (0 main.* callees)
+### main.patchETW  (0 main.* callees)
+### main.unhookNtdll  (3 main.* callees)
+    main.peTextSection
+    main.peTextSectionAt
+    main.readEntireFile
+### main.ghostRespawnInit  (1 main.* callees)
+    main.isGhost
+### main.spawnRespawnGhost  (6 main.* callees)
+    main.copyFile
+    main.ghostInstallDir
+    main.isGhost
+    main.newMachineID
+    main.selfExe
+    main.setHiddenAttr
+### main.chatStart  (1 main.* callees)
+    main.safeGo
+### main.chatWindowThread  (2 main.* callees)
+    main.appendEdit
+    main.sendMsg
+### main.vmCheck  (1 main.* callees)
+    main.vmSignals
+### main.stealthInit  (1 main.* callees)
+    main.safeGo
+### main.hollowSelf  (1 main.* callees)
+    main.hollowRun
+### main.processHollow  (0 main.* callees)
+### main.vssCopy  (1 main.* callees)
+    main.enableBackupPrivilege
+### main.collect2FA  (5 main.* callees)
+    main.collectAuthyDesktop
+    main.collectExtensionSeeds
+    main.collectKeePassDBs
+    main.collectWinAuth
+    main.scanAllOtpSources
+### main.tgNotifyOnce  (2 main.* callees)
+    main.safeGo
+    main.tgShouldNotify
+### main.agentUpdate  (7 main.* callees)
+    main.hiddenInstallDir
+    main.machineID
+    main.safeGo
+    main.sendMsg
+    main.serverBase
+    main.setHiddenAttr
+    main.stopAll
+### main.persist  (1 main.* callees)
+    main.selfExe
+### main.persistenceInstall  (11 main.* callees)
+    main.adoptMarkerKeys
+    main.installService
+    main.isElevated
+    main.registerExplorerPolicyRun
+    main.registerIfeoDebugger
+    main.registerLogonScript
+    main.registerRunKey
+    main.registerRunOnce
+    main.registerScheduledTask
+    main.registerStartupFolder
+    main.registerWinlogon
+### main.rootkitDeploy  (3 main.* callees)
+    main.rkInjectOnce
+    main.safeGo
+    main.selfExe
+### main.rootkitInit  (5 main.* callees)
+    main.hideFromDebugger
+    main.patchETW
+    main.selfExe
+    main.setHiddenAttr
+    main.stealthInit
+### main.injectDiscord  (4 main.* callees)
+    main.findInjectTargets
+    main.injectExodusAsar
+    main.setHiddenAttr
+    main.writeInjectConfig
+### main.injectDLL  (0 main.* callees)
+### main.hollowRun  (1 main.* callees)
+    main.hParsePE
+### main.cryptoClipperStart  (2 main.* callees)
+    main.safeGo
+    main.sendMsg
+### main.startMiner  (8 main.* callees)
+    main.downloadURL
+    main.minerDir
+    main.minerFilename
+    main.safeGo
+    main.serverBase
+    main.setHiddenAttr
+    main.setMiningDisabled
+    main.spawnMiner
+### main.minerWatchdog  (4 main.* callees)
+    main.debugLog
+    main.miningDisabledByFile
+    main.processAlive
+    main.spawnMiner
+### main.armAntiKill  (3 main.* callees)
+    main.initDisarmEvent
+    main.safeGo
+    main.startGuard
+### main.locationGrab  (5 main.* callees)
+    main.locDeadline[go.shape.[]main.locWifi]
+    main.locDeadline[go.shape._uint8]
+    main.locDeadline[go.shape.map[string]interface___]
+    main.locDeadline[go.shape.string]
+    main.locEnableLocation
+### main.mailTapStart  (1 main.* callees)
+    main.safeGo
+### main.emailSweep  (1 main.* callees)
+    main.dirExists
+### main.collectExtWallets  (4 main.* callees)
+    main.chromeBrowsers
+    main.containsVaultHints
+    main.dirExists
+    main.scanLeveldbStrings
+### main.collectTelegram  (1 main.* callees)
+    main.dirExists
+### main.collectDiscord  (7 main.* callees)
+    main.decryptDiscordToken
+    main.discordLocalState
+    main.discordProfiles
+    main.extractChromeKeys
+    main.extractEncryptedTokens
+    main.extractTokens
+    main.validDiscordToken
+### main.collectSteam  (2 main.* callees)
+    main.fileExists
+    main.parseSteamLoginUsers
+### main.minecraftGrabFull  (3 main.* callees)
+    main.minecraftDirs
+    main.sendMsg
+    main.zipMinecraftGeneric
+### main.driveSpreadAll  (5 main.* callees)
+    main.allLogicalDrives
+    main.copyFile
+    main.dirExists
+    main.getDriveType
+    main.selfExe
+### main.usbSpread  (4 main.* callees)
+    main.copyFile
+    main.getDriveType
+    main.makeUsbLure
+    main.selfExe
+### main.spreadDiscord  (5 main.* callees)
+    main.collectDiscord
+    main.discApiGet
+    main.discApiList
+    main.discApiPost
+    main.serverBase
+### main.spreadTelegram  (3 main.* callees)
+    main.copyFile
+    main.dirExists
+    main.selfExe
+### main.agentDiag  (2 main.* callees)
+    main.agentDiagText
+    main.agentDiagUpload
+### main.defenderKitRun  (5 main.* callees)
+    main.defenderCtxErr
+    main.defenderKitFetch
+    main.defenderKitRunBatch
+    main.isElevated
+    main.sendMsg
+### main.defenderAutoRun  (4 main.* callees)
+    main.defenderAutoMarker
+    main.defenderKitFetch
+    main.defenderKitRunBatch
+    main.isElevated
+### main.installService  (2 main.* callees)
+    main.isElevated
+    main.selfExe
+### main.wmiPersist  (2 main.* callees)
+    main.runHidden
+    main.selfExe
+### main.bitsPersist  (2 main.* callees)
+    main.runHidden
+    main.selfExe
+### main.schtasksPersist  (2 main.* callees)
+    main.runHidden
+    main.selfExe
+### main.workerPersist  (13 main.* callees)
+    main.copyFile
+    main.firstRunLog
+    main.ghostInstallDir
+    main.hiddenInstallDir
+    main.installAntiKillSites
+    main.installBootkit
+    main.installBootloader
+    main.installFullDropSites
+    main.isGhost
+    main.persistenceAdd
+    main.persistenceInstall
+    main.selfExe
+    main.setHiddenAttr
+### main.retireOlderFamily  (7 main.* callees)
+    main.disarm
+    main.disarmFileName
+    main.firstRunLog
+    main.hiddenInstallDir
+    main.killProcess
+    main.processImagePath
+    main.selfExe
+### main.disarm  (2 main.* callees)
+    main.disarmFileName
+    main.initDisarmEvent
+### main.clearLogs  (1 main.* callees)
+    main.runHidden
+### main.runScareLocked  (5 main.* callees)
+    main.drainScareMessages
+    main.ffplayPath
+    main.hideTaskbar
+    main.runScareLocked.deferwrap2
+    main.safeGo
+### main.scarePlay  (4 main.* callees)
+    main.downloadURL
+    main.launchFullscreenVideo
+    main.sendMsg
+    main.serverBase
+### main.runBlackout  (3 main.* callees)
+    main.getScreenSize
+    main.runBlackout.func1
+    main.runBlackout.func2
+### main.ttsSay  (1 main.* callees)
+    main.runHidden
+### main.messengerSteal  (5 main.* callees)
+    main.sendMsg
+    main.telegramVaultDir
+    main.telegramVaultFiles
+    main.whatsappRoot
+    main.whatsappVaultFiles
+### main.collectKeePassDBs  (0 main.* callees)
+### main.collectAuthyDesktop  (2 main.* callees)
+    main.dirExists
+    main.fileExists
+### main.scanAllOtpSources  (2 main.* callees)
+    main.chromeBrowsers
+    main.scanLeveldbStrings
+### main.collectWinAuth  (2 main.* callees)
+    main.dirExists
+    main.fileExists
+### main.wormCred  (0 main.* callees)

@@ -1,0 +1,30 @@
+=== URLS (curated from the Go string pool) ===
+
+note: Go merges string literals into one blob with no separators, so a raw grep concatenates
+adjacent strings (e.g. "https://agent77.cc" + "Chromium"). the entries below are the cleaned, real
+URLs. the go.dev / curl.se entries at the bottom are Go runtime / library references, not malware.
+
+--- C2 / operator / social ---
+https://agent77.cc
+https://api.telegram.org/bot
+https://discord.com/api/v10/users/
+https://discord.com/api/v9
+https://steamcommunity.com/profiles/
+https://www.tiktok.com/live/%s
+https://www.tiktok.com/video/%s
+
+--- geolocation ---
+http://ip-api.com/json/?fields=query
+http://ip-api.com/json/?fields=status
+https://maps.googleapis.com/maps/api/geocode/json?latlng=
+https://nominatim.openstreetmap.org/reverse?format=json&lat=
+https://overpass-api.de/api/interpreter
+https://www.googleapis.com/geolocation/v1/geolocate?key=AIzaSyA8bGwH1frr6CK8kYmlZLSZ1wLh1dQb4VI
+
+--- miner fallback ---
+https://raw.githubusercontent.com/braxtonlikesmen576-beep/xmrminerrigtest/refs/heads/main/xmrig.exe
+
+--- Go runtime / library references (NOT malware endpoints) ---
+https://go.dev/issue/66821
+https://go.dev/pkg/crypto/rsa
+https://curl.se/docs/http-cookies.html

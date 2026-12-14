@@ -1,0 +1,36 @@
+=== DOMAINS (curated) ===
+
+note: the Go string pool concatenates literals, so a raw grep merges adjacent strings
+("corporations" + "steamcommunity.com", "dll"+"currentuser"+"token"+"pocket"+"discord.com").
+the list below is the cleaned set. uncertain fragments (el.app, eq.io, eq.net, hash.net, idna.info)
+were dropped as likely artifacts / library references.
+
+--- malware-relevant ---
+agent77.cc            C2 / operator brand
+discord.com           token verify / inject / spread
+tiktok.com            cookie grab / comment post
+steamcommunity.com    steam profiles
+roblox.com            roblox tokens
+reddit.com
+twitter.com
+yandex.com
+telegram.org          operator notify
+ip-api.com            ip geolocation
+openstreetmap.org     reverse geocode (nominatim)
+overpass-api.de       geocode (overpass)
+googleapis.com        geocode / geolocate
+github.com            miner fallback host
+githubusercontent.com miner fallback (raw)
+
+--- Go library / runtime domains (NOT malware) ---
+golang.org
+go.dev
+modernc.org
+
+--- IPv4 ---
+104.21.29.190         Cloudflare fallback host (DIDY_FALLBACK_HOSTS)
+172.67.149.168        Cloudflare fallback host (DIDY_FALLBACK_HOSTS)
+1.1.1.1               likely a DNS resolver reference
+127.0.0.1             localhost
+
+(IMAP harvest hosts are listed in 07_secrets.txt.)

@@ -1,0 +1,42 @@
+note: the Go string pool concatenates literals with no separators, so raw grep output merges
+adjacent strings. the real registry keys are inside the runs below — leading/trailing fragments
+("100", "b", "cert", "count", "failed", "modules", "pass", "point", log text, command lines) are
+separate literals, not part of the key.
+
+100SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\notepad.exehttp
+bSoftware\Microsoft\Windows\CurrentVersion\Group Policy\Scripts\Logonpadding bytes must all be zeros unless AllowIllegalWrites is enabledhttp2
+certSoftware\Microsoft\Windows\CurrentVersion\Policies\System-o xmr-eu.kryptex.network
+countSOFTWARE\Microsoft\Windows NT\CurrentVersion\Time Zonesbufio.Scanner
+failedSoftware\Microsoft\Windows\CurrentVersion\RunOncefull WiFi scan empty
+Files\Microsoft\Windows Subsystem for Linuxno tiktok session cookie found 
+HKCU\Environment
+HKCU\scheduled_taskdiscord_tokenscrypto_walletsSteam
+HKCU\Software\Classes\CLSID\{
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\RunUnsolicited response received on idle HTTP channel starting with 
+HKCU\Software\Microsoft\Windows\CurrentVersion\Run
+HKCU\Software\Microsoft\Windows\CurrentVersion\RunVFW capture window never returned 
+HKCU\Software\Valve\Steam
+HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce
+HKLM\SYSTEM\Setup
+HKLM\SYSTEM\Setup\CmdLineSystem
+HKLM\SYSTEM\Setup\SetupType
+HKLM\UsersLogonlogonAmigoTorch
+HKLM\Winlogon\Shell2026-01-01 00
+HKLM\Winlogon\Userinit\Policies\Explorer\Runcannot open key 
+modulesSoftware\Microsoft\Windows\CurrentVersion\Policies\Explorer\Runinternal
+passSOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Optionsgo package net
+pointSoftware\Microsoft\Windows\CurrentVersion\Policies\ExplorerHKLM\SOFTWARE\Policies\Microsoft\Windows\LocationAndSensorsThe application was unable to start correctly 
+SOFTWARE\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\locationreg add 
+SOFTWARE\Microsoft\Windows\CurrentVersion\didy_tg_go package net
+SOFTWARE\Microsoft\Windows\CurrentVersion\didy_tgtaskkill 
+Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Rungot 
+Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\RunOncepowershell -NoProfile -Command 
+Software\Microsoft\Windows\CurrentVersion\RunServicesOnceSoftware\Wow6432Node\Microsoft\Windows\CurrentVersion\Runhttps
+Software\Microsoft\Windows\CurrentVersion\RunServicesSOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogonhttp
+SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\bytes.Buffer
+SOFTWARE\Microsoft\Windows NT\CurrentVersionlauncher_msa_credentials_microsoft_store.binMicrosoft\Windows\CurrentVersion\RunServiceshttp
+StartupSoftware\Microsoft\Windows\CurrentVersion\Runboot service already present
+Wow6432Node\Microsoft\Windows\CurrentVersion\RunOnce
+Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstallfmt

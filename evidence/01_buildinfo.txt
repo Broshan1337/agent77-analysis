@@ -1,0 +1,18 @@
+=== GO BUILD INFO (extracted statically from the binary) ===
+Go version:   go1.26.5
+Module path:  didyagent   (private module, no VCS/domain prefix)
+Build flags:  -buildmode=exe  -compiler=gc  -trimpath=true
+Env:          CGO_ENABLED=0  GOAMD64=v1  GOARCH=amd64  GOOS=windows
+VCS stamp:    none (no vcs.revision / vcs.time -> built outside git or stripped)
+
+=== DEPENDENCIES (all legitimate, no malicious 3rd-party libs) ===
+github.com/dustin/go-humanize
+github.com/mattn/go-isatty
+github.com/ncruces/go-strftime
+github.com/remyoudompheng/bigfft
+golang.org/x/crypto
+golang.org/x/sys
+modernc.org/libc
+modernc.org/mathutil
+modernc.org/memory
+modernc.org/sqlite
